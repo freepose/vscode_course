@@ -1,5 +1,5 @@
 ﻿
-// fibonacci using array
+// select sort
 
 #include <stdio.h>
 #include <time.h>
